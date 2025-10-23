@@ -1,0 +1,133 @@
+
+
+
+
+.test{
+    width: 100%;
+    height: 500px;
+    background-color: red;
+}
+
+
+/* Slider Container */
+.demo {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Slick Track & Slide Gap */
+.slick-list {
+  margin: 0 -10px; /* compensate for slide margin */
+}
+
+.slick-slide {
+  margin: 0 10px;          /* horizontal gap */
+  display: flex;
+  align-items: stretch;     /* equal height slides */
+}
+
+/* Slide Styling */
+.demo .slide {
+  padding: 40px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #f8f8f8; /* fallback */
+}
+
+/* Slide Content */
+.demo .slide p {
+  font-size: 18px;
+  font-style: italic;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.demo .slide h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Slick Arrows */
+.slick-prev,
+.slick-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  line-height: 40px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 0.3s;
+}
+
+.slick-prev:hover,
+.slick-next:hover {
+  background-color: #555;
+}
+
+.slick-prev {
+  left: -20px;
+}
+
+.slick-next {
+  right: -20px;
+}
+
+/* Slick Dots */
+.slick-dots {
+  bottom: -30px;
+  display: flex !important;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.slick-dots li {
+  margin: 0 5px;
+}
+
+.slick-dots li button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ccc;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slick-dots li button:hover {
+  background: #999;
+}
+
+.slick-dots li.slick-active button {
+  background: #333;
+  transform: scale(1.2);
+}
+
+/* Responsive tweaks */
+@media (max-width: 1024px) {
+  .slick-prev { left: -15px; }
+  .slick-next { right: -15px; }
+}
+
+@media (max-width: 768px) {
+  .slick-prev { left: -10px; }
+  .slick-next { right: -10px; }
+  .demo .slide { padding: 30px 15px; }
+}
